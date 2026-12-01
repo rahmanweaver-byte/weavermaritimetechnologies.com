@@ -134,6 +134,8 @@ export default {
   "SBA Service-Disabled Veteran-Owned Certified": "Certificación SBA para empresas de veteranos con discapacidad relacionada con el servicio",
   "Service-Disabled Veteran-Owned Small Business (SDVOSB)": "Pequeña empresa de veteranos con discapacidad relacionada con el servicio (SDVOSB)",
   "Veteran-Owned Small Business (VOSB)": "Pequeña empresa de veteranos (VOSB)",
+  "Socioeconomic": "Categoría socioeconómica",
+  "Small Disadvantaged Business (SDB)": "Pequeña empresa en desventaja (SDB)",
   "Verify in SBA Small Business Search": "Verificar en el buscador de pequeñas empresas de la SBA",
   "Entity": "Entidad",
   "California LLC, established 2026": "LLC de California constituida en 2026",
