@@ -4,7 +4,7 @@ import operationsTour from './i18n-tour-ops.js';
 
 const spanish = { ...operationsTour, ...coreTour, ...home };
 const storageKey = 'wmt-language';
-const previewOrigin = 'https://weaver-maritime-portal-preview.chummyshrew24.chatgpt.site/';
+const previewOrigin = 'https://portal.weavermaritimetechnologies.com/';
 const translatedAttributes = ['alt', 'aria-label', 'placeholder', 'title', 'content'];
 const excluded = 'script, style, noscript, textarea, [data-wmt-language], [data-wmt-portal], [data-wmt-statement]';
 const sourceValues = new WeakMap();
