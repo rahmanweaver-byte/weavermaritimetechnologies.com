@@ -22,7 +22,6 @@ export default {
   "Everything else": "Otras consultas",
   "Location": "Ubicación",
   "Customer portal": "Portal del cliente",
-  "Client portal": "Portal del cliente",
   "Take the guided tour": "Iniciar el recorrido guiado",
   "Capability statement": "Declaración de capacidades",
   "Download the PDF": "Descargar el PDF",
