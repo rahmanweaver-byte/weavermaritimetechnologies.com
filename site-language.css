@@ -46,12 +46,6 @@
   cursor: pointer;
 }
 
-.wmt-site-language [data-wmt-portal] {
-  color: #142338;
-  background: #e7c17f;
-  border-color: #e7c17f;
-}
-
 .wmt-site-language > :hover {
   box-shadow: 0 0 0 2px rgba(209, 173, 106, 0.32);
 }
