@@ -4,9 +4,8 @@ import operationsTour from './i18n-tour-ops.js';
 
 const spanish = { ...operationsTour, ...coreTour, ...home };
 const storageKey = 'wmt-language';
-const previewOrigin = 'https://portal.weavermaritimetechnologies.com/';
 const translatedAttributes = ['alt', 'aria-label', 'placeholder', 'title', 'content'];
-const excluded = 'script, style, noscript, textarea, [data-wmt-language], [data-wmt-portal], [data-wmt-statement]';
+const excluded = 'script, style, noscript, textarea, [data-wmt-language], [data-wmt-statement]';
 const sourceValues = new WeakMap();
 const messagesWithFields = [
   {
@@ -98,13 +97,6 @@ function syncControls() {
     button.setAttribute('aria-label', language === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish');
     button.hidden = false;
   }
-  for (const link of document.querySelectorAll('[data-wmt-portal]')) {
-    const url = new URL(previewOrigin);
-    url.searchParams.set('lang', language);
-    link.href = url.href;
-    const label = language === 'es' ? 'Portal de clientes' : 'Client portal';
-    if (link.textContent !== label) link.textContent = label;
-  }
 }
 
 function observePage() {
@@ -122,8 +114,8 @@ const observer = new MutationObserver(records => {
     else for (const node of record.addedNodes) localizeSubtree(node);
   }
   if (records.some(record => record.type === 'childList' && [...record.addedNodes].some(node =>
-    node.nodeType === Node.ELEMENT_NODE && (node.matches('[data-wmt-language], [data-wmt-portal]') ||
-      node.querySelector('[data-wmt-language], [data-wmt-portal]'))))) syncControls();
+    node.nodeType === Node.ELEMENT_NODE && (node.matches('[data-wmt-language]') ||
+      node.querySelector('[data-wmt-language]'))))) syncControls();
   observePage();
 });
 
