@@ -738,28 +738,39 @@
 })();
 </script>
 <script>
-// For the curious: a note in the browser console, and a burnt orange salute for anyone who types "hookem"
+// For the curious: a note in the browser console, and a salute for anyone who types
+// "texas" or "hookem" (burnt orange) or "alabama" or "rolltide" (crimson)
 (() => {
   try {
     console.log('%cHook \u2019em. \uD83E\uDD18', 'color:#BF5700;font:700 16px/1.4 Archivo,system-ui,sans-serif');
     console.log('Weaver Maritime Technologies. Built in San Diego by a Longhorn.');
   } catch (e) {}
-  const secret = 'hookem';
+  const salutes = [
+    { words: ['texas', 'hookem'], text: 'Hook \u2019em \uD83E\uDD18', color: '#BF5700' },
+    { words: ['alabama', 'rolltide'], text: 'Roll Tide \uD83D\uDC18', color: '#9E1B32' }
+  ];
+  const longest = Math.max(...salutes.flatMap((s) => s.words.map((w) => w.length)));
   let typed = '';
+  let toast = null;
   document.addEventListener('keydown', (e) => {
     const t = e.target;
     if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
-    if (!e.key || e.key.length !== 1) return;
-    typed = (typed + e.key.toLowerCase()).slice(-secret.length);
-    if (typed !== secret) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    // Letters only, so "roll tide" and "hook 'em" count too
+    if (!e.key || !/^[a-z]$/i.test(e.key)) return;
+    typed = (typed + e.key.toLowerCase()).slice(-longest);
+    const salute = salutes.find((s) => s.words.some((w) => typed.endsWith(w)));
+    if (!salute) return;
     typed = '';
-    const toast = document.createElement('div');
-    toast.setAttribute('role', 'status');
-    toast.textContent = 'Hook \u2019em \uD83E\uDD18';
-    toast.style.cssText = 'position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:9999;padding:14px 26px;border-radius:999px;background:#BF5700;color:#FFFFFF;font:700 18px/1 Archivo,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,0.35);transition:opacity 0.4s';
-    document.body.appendChild(toast);
-    setTimeout(() => { toast.style.opacity = '0'; }, 2200);
-    setTimeout(() => toast.remove(), 2700);
+    if (toast) toast.remove();
+    const el = document.createElement('div');
+    toast = el;
+    el.setAttribute('role', 'status');
+    el.textContent = salute.text;
+    el.style.cssText = 'position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:9999;padding:14px 26px;border-radius:999px;background:' + salute.color + ';color:#FFFFFF;font:700 18px/1 Archivo,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,0.35);transition:opacity 0.4s';
+    document.body.appendChild(el);
+    setTimeout(() => { el.style.opacity = '0'; }, 2200);
+    setTimeout(() => { el.remove(); if (toast === el) toast = null; }, 2700);
   });
 })();
 </script>
