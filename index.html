@@ -739,7 +739,8 @@
 </script>
 <script>
 // For the curious: a note in the browser console, and a salute in school colors for anyone who types
-// "texas" or "hookem", "alabama" or "rolltide", "sdsu" or "aztecs", or "tuskegee" or "skegee"
+// "texas" or "hookem", "alabama" or "rolltide", "sdsu" or "aztecs", "tuskegee" or "skegee",
+// or "minnesota", "gophers", or "skiumah"
 (() => {
   try {
     console.log('%cHook \u2019em. \uD83E\uDD18', 'color:#BF5700;font:700 16px/1.4 Archivo,system-ui,sans-serif');
@@ -750,7 +751,8 @@
     { words: ['texas', 'hookem'], text: 'Hook \u2019em \uD83E\uDD18', bg: '#BF5700' },
     { words: ['alabama', 'rolltide'], text: 'Roll Tide \uD83D\uDC18', bg: '#9E1B32' },
     { words: ['sdsu', 'aztecs'], text: 'Go Aztecs!', bg: '#000000', ring: '#D41736' },
-    { words: ['tuskegee', 'skegee'], text: 'Go Golden Tigers \uD83D\uDC2F', bg: '#7B0707', fg: '#F2BD2C', ring: '#F2BD2C' }
+    { words: ['tuskegee', 'skegee'], text: 'Go Golden Tigers \uD83D\uDC2F', bg: '#7B0707', fg: '#F2BD2C', ring: '#F2BD2C' },
+    { words: ['minnesota', 'gophers', 'skiumah'], text: 'Ski-U-Mah! Go Gophers', bg: '#FFCC33', fg: '#7A0019', ring: '#7A0019' }
   ];
   const longest = Math.max(...salutes.flatMap((s) => s.words.map((w) => w.length)));
   let typed = '';
