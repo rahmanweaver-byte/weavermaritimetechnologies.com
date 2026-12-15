@@ -738,16 +738,19 @@
 })();
 </script>
 <script>
-// For the curious: a note in the browser console, and a salute for anyone who types
-// "texas" or "hookem" (burnt orange) or "alabama" or "rolltide" (crimson)
+// For the curious: a note in the browser console, and a salute in school colors for anyone who types
+// "texas" or "hookem", "alabama" or "rolltide", "sdsu" or "aztecs", or "tuskegee" or "skegee"
 (() => {
   try {
     console.log('%cHook \u2019em. \uD83E\uDD18', 'color:#BF5700;font:700 16px/1.4 Archivo,system-ui,sans-serif');
     console.log('Weaver Maritime Technologies. Built in San Diego by a Longhorn.');
   } catch (e) {}
+  // bg = pill color, fg = text color (white if not set), ring = outline color (none if not set)
   const salutes = [
-    { words: ['texas', 'hookem'], text: 'Hook \u2019em \uD83E\uDD18', color: '#BF5700' },
-    { words: ['alabama', 'rolltide'], text: 'Roll Tide \uD83D\uDC18', color: '#9E1B32' }
+    { words: ['texas', 'hookem'], text: 'Hook \u2019em \uD83E\uDD18', bg: '#BF5700' },
+    { words: ['alabama', 'rolltide'], text: 'Roll Tide \uD83D\uDC18', bg: '#9E1B32' },
+    { words: ['sdsu', 'aztecs'], text: 'Go Aztecs!', bg: '#000000', ring: '#D41736' },
+    { words: ['tuskegee', 'skegee'], text: 'Go Golden Tigers \uD83D\uDC2F', bg: '#7B0707', fg: '#F2BD2C', ring: '#F2BD2C' }
   ];
   const longest = Math.max(...salutes.flatMap((s) => s.words.map((w) => w.length)));
   let typed = '';
@@ -767,7 +770,8 @@
     toast = el;
     el.setAttribute('role', 'status');
     el.textContent = salute.text;
-    el.style.cssText = 'position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:9999;padding:14px 26px;border-radius:999px;background:' + salute.color + ';color:#FFFFFF;font:700 18px/1 Archivo,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,0.35);transition:opacity 0.4s';
+    const shadow = (salute.ring ? 'inset 0 0 0 3px ' + salute.ring + ',' : '') + '0 10px 30px rgba(0,0,0,0.35)';
+    el.style.cssText = 'position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:9999;padding:14px 26px;border-radius:999px;background:' + salute.bg + ';color:' + (salute.fg || '#FFFFFF') + ';font:700 18px/1 Archivo,system-ui,sans-serif;box-shadow:' + shadow + ';transition:opacity 0.4s';
     document.body.appendChild(el);
     setTimeout(() => { el.style.opacity = '0'; }, 2200);
     setTimeout(() => { el.remove(); if (toast === el) toast = null; }, 2700);
