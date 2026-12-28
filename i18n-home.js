@@ -67,7 +67,7 @@ export default {
   "Problems are caught before installation, not after it.": "Detectamos los problemas antes de la instalación.",
   "QR-to-portal field tracking": "Seguimiento en campo con códigos QR y el portal",
   "Technicians scan the QR code posted in each compartment to pull up its drawings, work items and checklists. Every update posts to our customer portal in real time.": "Los técnicos escanean el código QR de cada compartimento para consultar sus planos, tareas y listas de verificación. Todas las actualizaciones aparecen en tiempo real en el portal del cliente.",
-  "Progress you can see as it happens, without waiting for a report.": "Puedes ver el avance de inmediato, sin esperar un informe.",
+  "Progress you can see as it happens, in addition to every required report.": "Puedes ver el avance de inmediato, además de todos los informes requeridos.",
   "Our focus": "Nuestro enfoque",
   "Every shipboard alteration starts with a plan and ends with a record. We do the installation in between and keep both straight, so supervisors, the prime and inspectors all work from the same picture.": "Toda modificación a bordo comienza con un plan y termina con un registro. Ejecutamos la instalación y mantenemos el plan y el registro al día para que supervisores, contratistas principales e inspectores trabajen con la misma información.",
   "Who we are": "Quiénes somos",
@@ -81,11 +81,11 @@ export default {
 
   // Customer portal
   "From the deckplate to your desk, as it happens.": "De la cubierta a tu escritorio, en tiempo real.",
-  "Our technicians update each compartment on a tablet, in the space. You follow the work in a secure portal: status, quality evidence and open items, without waiting for a report.": "Nuestros técnicos registran las actualizaciones desde cada compartimento con una tableta. Puedes consultar el estado, la evidencia de calidad y los asuntos pendientes en un portal seguro, sin esperar un informe.",
+  "Our technicians update each compartment on a tablet, in the space. You follow the work in a secure portal: status, quality evidence and open items, without waiting for a report. The portal is in addition to traditional reporting: every report your contract requires still arrives in its usual form.": "Nuestros técnicos registran las actualizaciones desde cada compartimento con una tableta. Puedes consultar el estado, la evidencia de calidad y los asuntos pendientes en un portal seguro, sin esperar un informe. El portal se suma a los informes tradicionales: cada informe que exige tu contrato se sigue entregando en su formato habitual.",
   "Step 1 in the demo: the technician's tablet": "Paso 1 de la demostración: la tableta del técnico",
   "Technician tablet after scanning compartment 2-126-1-L, with the space marked ready for QA and today's checklist": "Tableta del técnico tras escanear el compartimento 2-126-1-L, marcado como listo para la inspección de calidad y con la lista de verificación del día",
   "Scan in the space": "Escanear en el compartimento",
-  "A technician scans the QR code posted in the compartment, then updates its status, checklist and photos.": "El técnico escanea el código QR del compartimento y actualiza el estado, la lista de verificación y las fotos.",
+  "A technician scans the QR code posted in the compartment, then updates its status and checklist.": "El técnico escanea el código QR del compartimento y actualiza el estado y la lista de verificación.",
   "Step 2 in the demo: the project overview": "Paso 2 de la demostración: resumen del proyecto",
   "Portal project status: a closeout map of deck 2 colored by status, progress counts and a live activity feed": "Estado del proyecto en el portal: plano de cierre de la cubierta 2 con colores por estado, recuentos de avance y actividad en tiempo real",
   "See it live": "Ver el avance en tiempo real",

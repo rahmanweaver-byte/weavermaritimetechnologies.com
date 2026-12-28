@@ -8,7 +8,7 @@
     {
       page: 'field.html',
       title: 'In the space',
-      text: "A Weaver Maritime Technologies technician scans the QR code posted in compartment 2-126-1-L. The tablet shows today's work for that space, and every status change and photo posts to your portal.",
+      text: "A Weaver Maritime Technologies technician scans the QR code posted in compartment 2-126-1-L. The tablet shows today's work for that space, and every status change posts to your portal.",
       spot: 'Ready for QA',
     },
     {
